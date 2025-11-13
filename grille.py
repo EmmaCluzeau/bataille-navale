@@ -23,3 +23,13 @@ class Grille:
         for ligne in self.matrice:
             resultat += "".join(ligne) + "\n"
         return resultat
+    
+    def ajoute(self, bateau):
+        for (x, y) in bateau.positions:
+            if x < 0 or x >= self.nombre_lignes or y < 0 or y >= self.nombre_colonnes:
+                return  
+
+
+        for (x, y) in bateau.positions:
+            self.matrice[x][y] = "⛵"
+
