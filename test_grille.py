@@ -22,3 +22,6 @@ if __name__ == "__main__":
     print("Tests réussis")
 
 
+from grille import Grille
+g = Grille(5, 8)
+print(g)
