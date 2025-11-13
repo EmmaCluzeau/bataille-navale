@@ -16,3 +16,10 @@ class Grille:
             self.matrice[ligne][colonne] = touche
         else:
             print("Tir en dehors de la grille")
+
+    
+    def __str__(self):
+        resultat = ""
+        for ligne in self.matrice:
+            resultat += "".join(ligne) + "\n"
+        return resultat
