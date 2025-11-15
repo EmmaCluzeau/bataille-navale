@@ -21,7 +21,7 @@ class Bateau:
 
     def coulé(self, grille) :
         for (x, y) in self.positions:
-            if grille.matrice[x][y] != "x":  
+            if grille.matrice[x][y] != "💣":  
                 return False
         return True
 
