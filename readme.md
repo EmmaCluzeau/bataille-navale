@@ -6,7 +6,7 @@ Pour l'installer :
 
 - Crée un environnement virtuel et l'installer : 
 python -m venv .venv
-venv\Scripts\activate
+.venv\Scripts\activate
 
 - Installe les dépendances : 
 pip install -r requirements.txt
