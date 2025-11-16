@@ -1,4 +1,4 @@
-class Grille:
+class Grille :
 
     def __init__(self, nombre_lignes=5, nombre_colonnes=8):
         self.vide = "~"  # caractère pour une case vide
